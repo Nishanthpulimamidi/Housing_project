@@ -1,0 +1,10 @@
+data/
+datasets/
+*.csv
+*.parquet
+*.zip
+*.h5
+*.pkl
+data/raw/*.csv
+data/processed/*.csv
+logs/
